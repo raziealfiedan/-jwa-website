@@ -2504,3 +2504,7 @@ body > .progress { position: fixed; top: 0; left: 0; right: 0; bottom: auto; hei
 
 /* v64 – pull quotes: no stretched word gaps */
 blockquote.pull p{text-align:left}
+
+/* v67 – framed award images are square */
+.recog-ph{aspect-ratio:1/1}
+.recog-ph img{object-fit:cover}
