@@ -2099,7 +2099,7 @@ body[data-page="contact"] .phead { padding-bottom: clamp(40px,4.5vw,64px); }
    ================================================================== */
 
 /* Header: one size at the top and when scrolling, even spacing, "Design & Build" beside the mark */
-:root { --header-h: 84px; --brand-h: 52px; }
+:root { --header-h: 84px; --brand-h: 46px; }
 .header .header-bar, .header.scrolled .header-bar { height: var(--header-h); padding: 0 16px 0 16px; }
 .header .brand { display: flex; align-items: center; gap: 14px; flex: none; }
 .header .brand .brand-mark, .header.scrolled .brand .brand-mark { height: var(--brand-h); width: auto; }
@@ -2108,8 +2108,8 @@ body[data-page="contact"] .phead { padding-bottom: clamp(40px,4.5vw,64px); }
 .brand-text small { font-size: 10px; letter-spacing: .34em; text-transform: uppercase; font-weight: 500; opacity: .75; }
 .header.on-dark .brand-text { color: #fff; }
 .menu-open .header.on-dark .brand-text { color: #14283c; }
-@media (max-width: 960px) { :root { --header-h: 66px; --brand-h: 40px; } .header .header-bar, .header.scrolled .header-bar { padding: 0 8px 0 13px; } }
-@media (max-width: 520px) { :root { --header-h: 58px; --brand-h: 34px; } .brand-text small { display: none; } .brand-text b { font-size: 12px; letter-spacing: .1em; } }
+@media (max-width: 960px) { :root { --header-h: 66px; --brand-h: 36px; } .header .header-bar, .header.scrolled .header-bar { padding: 0 8px 0 13px; } }
+@media (max-width: 520px) { :root { --header-h: 58px; --brand-h: 31px; } .brand-text small { display: none; } .brand-text b { font-size: 12px; letter-spacing: .1em; } }
 
 /* Partner logos: much bigger, side to side, in colour */
 .sec .logo-wall { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: clamp(10px, 1.2vw, 18px); }
