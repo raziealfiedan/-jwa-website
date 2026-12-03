@@ -2518,3 +2518,8 @@ blockquote.pull p{text-align:left}
 
 /* v68 – Vendor Day cover photo: keep the stage and faces in frame */
 img.sv-cover{object-fit:cover;object-position:50% 47%}
+
+/* v74 — home "Local Talent" group photo shown whole (no one cropped) */
+.people-ph{aspect-ratio:2576/1191!important}
+@media (max-width:860px){.people-ph{aspect-ratio:2576/1191!important}}
+.people-home .stack-l p{text-align:left;text-justify:auto}
