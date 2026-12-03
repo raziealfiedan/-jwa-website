@@ -2508,3 +2508,13 @@ blockquote.pull p{text-align:left}
 /* v67 – framed award images are square */
 .recog-ph{aspect-ratio:1/1}
 .recog-ph img{object-fit:cover}
+
+/* v68 – organisation chart as at 25/10/26: two stacked branches */
+.oc--stack .oc-branches{grid-template-columns:1fr;gap:64px;padding-top:0}
+.oc--stack .oc-branches::before,.oc--stack .oc-branches::after,.oc--stack .oc-branch::before{display:none}
+.oc--stack .oc-top{margin-bottom:0}
+@media(max-width:860px){.oc--stack .oc-branches{gap:48px}.oc--stack .oc-depts{grid-template-columns:repeat(auto-fit,minmax(190px,1fr))}.oc--stack .oc-depts::after,.oc--stack .oc-dept::before{display:none}}
+@media(max-width:520px){.oc--stack .oc-depts{grid-template-columns:1fr}}
+
+/* v68 – Vendor Day cover photo: keep the stage and faces in frame */
+img.sv-cover{object-fit:cover;object-position:50% 47%}
