@@ -2530,3 +2530,7 @@ img.sv-cover{object-fit:cover;object-position:50% 47%}
 .oc--stack .oc-depts{width:calc(var(--n)*20%);min-width:min(100%,260px)}
 .oc--stack .oc-node--lead small{text-align:center;line-height:1.5}
 @media(max-width:860px){.oc--stack .oc-depts{width:100%}}
+
+/* v83 — Elemen Utara KK: crop the watermark/labels off the bottom-right of the photos */
+img[alt^="Elemen Utara KK"]{transform:scale(1.17);transform-origin:0 0}
+.pg-item,.pcard-media,.phero-media{overflow:hidden}
