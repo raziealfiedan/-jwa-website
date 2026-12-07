@@ -2523,3 +2523,10 @@ img.sv-cover{object-fit:cover;object-position:50% 47%}
 .people-ph{aspect-ratio:2576/1191!important}
 @media (max-width:860px){.people-ph{aspect-ratio:2576/1191!important}}
 .people-home .stack-l p{text-align:left;text-justify:auto}
+
+/* v79 — org chart follows the updated structure (several reporting groups under the COO) */
+.oc--stack .oc-branches{gap:56px}
+.oc--stack .oc-branch{width:100%}
+.oc--stack .oc-depts{width:calc(var(--n)*20%);min-width:min(100%,260px)}
+.oc--stack .oc-node--lead small{text-align:center;line-height:1.5}
+@media(max-width:860px){.oc--stack .oc-depts{width:100%}}
