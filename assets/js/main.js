@@ -606,18 +606,24 @@ function initProjects() {
     if (list.length - shown > 0 && list.length - shown <= 3) shown = list.length; /* never a button for just 1-3 more */
     grid.innerHTML = list.slice(0, shown).map(card).join('');
     if (blurb) { const t = BLURB[current] || BLURB.all; blurb.innerHTML = `<b>${t[0]}</b><span>${t[1]}</span>`; }
-    if (more) { const left = list.length - shown; more.hidden = left <= 0; more.querySelector('span').textContent = `Show more projects (${Math.max(left, 0)} more)`; }
+    if (more) { const left = list.length - shown; more.hidden = left <= 0; more.querySelector('span').textContent = `Show all projects (${Math.max(left, 0)} more)`; }
     initReveal();
   };
-  if (more) more.querySelector('button').addEventListener('click', () => { shown += STEP; draw(); });
+  const KEY = 'jwaProjView';
+  const saved = (() => { try { return JSON.parse(sessionStorage.getItem(KEY) || 'null'); } catch { return null; } })();
+  if (more) more.querySelector('button').addEventListener('click', () => { shown = Infinity; save(); draw(); });
+  function save() { try { sessionStorage.setItem(KEY, JSON.stringify({ k: current, all: shown === Infinity })); } catch {} }
   bar.addEventListener('click', e => {
     const b = e.target.closest('button[data-k]'); if (!b) return;
     current = b.dataset.k;
     bar.querySelectorAll('button[data-k]').forEach(x => x.setAttribute('aria-pressed', x === b));
     history.replaceState(null, '', current === 'all' ? location.pathname : '#' + current);
-    shown = STEP; draw();
+    shown = STEP; save(); draw();
   });
+  if (saved && saved.all) { shown = Infinity; }
   draw();
+  grid.addEventListener('click', e => { if (e.target.closest('a.alb')) { try { sessionStorage.setItem(KEY + 'Y', String(scrollY)); } catch {} } });
+  try { const y = sessionStorage.getItem(KEY + 'Y'); if (y && saved && saved.all) { sessionStorage.removeItem(KEY + 'Y'); requestAnimationFrame(() => scrollTo(0, +y)); } } catch {}
 }
 
 /* ---------- Single project page ---------- */
@@ -643,7 +649,10 @@ function initProjectPage() {
     <div>${ICON.years}<dt>Year</dt><dd>${p.year || TBC}</dd></div>
     <div>${ICON.value}<dt>Contract value</dt><dd>${p.value || TBC}</dd></div>
     <div>${ICON.crane}<dt>Status</dt><dd>${p.ongoing ? 'Under construction' : 'Completed'}</dd></div>
+    <div>${ICON.building}<dt>Project type</dt><dd>${p.type || p.sectorLabel}</dd></div>
     <div>${ICON.plan}<dt>Scope</dt><dd>${p.scope}</dd></div>`;
+  const backBtn = document.querySelector('[data-p-back]');
+  if (backBtn) backBtn.addEventListener('click', e => { if (/projects\.html/.test(document.referrer) && history.length > 1) { e.preventDefault(); history.back(); } });
   const gal = root.querySelector('[data-p-gallery]');
   gal.innerHTML = p.images.map((src, j) => `<button type="button" class="pg-item${j === 0 ? ' pg-item--wide' : ''}" data-i="${j}" aria-label="Open photo ${j + 1}"><img src="${src}" alt="${p.name}, photo ${j + 1}" loading="lazy"></button>`).join('');
   // Related: same sector first

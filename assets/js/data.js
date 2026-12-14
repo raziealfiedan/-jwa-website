@@ -124,3 +124,13 @@ PROJECTS.forEach(p => {
   p.images = p.images.map(src => (src.startsWith('assets/') ? src : BLOB + src));
   p.sectorLabel = p.label || (SECTORS.find(s => s.key === p.sector) || {}).label || '';
 });
+
+/* Order per JWA feedback 10/12/26: SESB > ConocoPhillips > Qhazanah > Suria > VTS > JSK > ibis > Proton first,
+   then the rest grouped by category (as displayed) and newest year first. */
+(function () {
+  const first = ['sesb-kwsp-hq', 'conocophillips-office', 'qhazanah-sabah-ppns', 'suria-capital-jq', 'vts-group-sutera', 'jsk-group-far-east', 'inanam-taipan-ibis', 'putatan-proton'];
+  const sec = k => SECTORS.findIndex(s => s.key === k);
+  const head = first.map(sl => PROJECTS.find(p => p.slug === sl)).filter(Boolean);
+  const rest = PROJECTS.filter(p => !first.includes(p.slug)).sort((a, b) => (sec(a.sector) - sec(b.sector)) || ((+b.year || 0) - (+a.year || 0)));
+  PROJECTS.splice(0, PROJECTS.length, ...head, ...rest);
+})();
