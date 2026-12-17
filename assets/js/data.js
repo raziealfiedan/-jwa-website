@@ -45,7 +45,7 @@ const PROJECTS = [
     images: ['assets/img/work/suria/01.jpg', 'assets/img/work/suria/02.jpg', 'assets/img/work/suria/12.jpg', 'assets/img/work/suria/05.jpg', 'assets/img/work/suria/06.jpg', 'assets/img/work/suria/11.jpg', 'assets/img/work/suria/16.jpg', 'assets/img/work/suria/13.jpg', 'assets/img/work/suria/08.jpg', 'assets/img/work/suria/04.jpg', 'assets/img/work/suria/09.jpg', 'assets/img/work/suria/03.jpg', 'assets/img/work/suria/14.jpg', 'assets/img/work/suria/17.jpg', 'assets/img/work/suria/10.jpg', 'assets/img/work/suria/07.jpg'] },
   { slug: 'putatan-proton', name: 'Proton Putatan 3S', sector: 'commercial', label: 'Showroom',
     client: 'Proton', location: 'Putatan', year: '2019', value: 'RM5 million', scope: '3S centre design & build',
-    images: ['assets/img/work/putatan-proton/hd/01.jpg', 'assets/img/work/putatan-proton/hd/02.jpg', 'commercial/putatan-proton/IMG_7548-Fq38XaMROtWL1GPCOWKdI2bHlifnhy.jpg', 'commercial/putatan-proton/IMG_7573-JAerOoESDtjjAlfnADeD9H9muuBuyl.jpg', 'commercial/putatan-proton/IMG_7591-YHw3p4uadGzc3HvXjRImMv9gJDUX4J.jpg'] },
+    images: ['assets/img/work/putatan-proton/hd/01.jpg', 'assets/img/work/putatan-proton/hd/02.jpg', 'assets/img/work/putatan-proton/hd/r1.jpg', 'assets/img/work/putatan-proton/hd/r2.jpg', 'assets/img/work/putatan-proton/hd/r3.jpg'] },
   { slug: 'sesb-keningau', name: 'SESB Keningau', sector: 'corporate',
     client: 'Sabah Electricity Sdn Bhd', location: 'Keningau', year: null, value: null, scope: 'Regional office fit-out',
     images: ['assets/img/work/sesb-keningau/01.jpg', 'assets/img/work/sesb-keningau/02.jpg', 'assets/img/work/sesb-keningau/03.jpg', 'assets/img/work/sesb-keningau/04.jpg', 'assets/img/work/sesb-keningau/05.jpg', 'assets/img/work/sesb-keningau/06.jpg', 'assets/img/work/sesb-keningau/07.jpg', 'assets/img/work/sesb-keningau/08.jpg', 'assets/img/work/sesb-keningau/09.jpg', 'assets/img/work/sesb-keningau/10.jpg', 'assets/img/work/sesb-keningau/11.jpg', 'assets/img/work/sesb-keningau/12.jpg', 'assets/img/work/sesb-keningau/13.jpg', 'assets/img/work/sesb-keningau/14.jpg'] },
@@ -53,20 +53,20 @@ const PROJECTS = [
   // ---- Government
   { slug: 'jkr-sk-kuala-namadan', name: 'JKR SK Kuala Namadan', sector: 'government',
     client: 'Jabatan Kerja Raya', location: 'Sabah', year: null, value: null, scope: 'Public school works',
-    images: ['government/jkr-sk-kuala-namadan/Enscape_2025-08-01-15-57-39_Enscape%20scene%201-SUwEmoBIUyRlpLBUHyjtxCEKniKJzH.jpg', 'government/jkr-sk-kuala-namadan/Enscape_2025-08-01-15-57-39_Scene%202-YxmujzBbmJN2tMOcIw3CuBA9MNj7Lr.jpg', 'government/jkr-sk-kuala-namadan/Enscape_2025-08-01-15-57-39_Scene%203-wbsUiI6sAj9OzbVZ97agFeUO2hhG7O.jpg'] },
+    images: ['assets/img/work/jkr-sk-kuala-namadan/hd/r1.jpg', 'assets/img/work/jkr-sk-kuala-namadan/hd/r2.jpg', 'assets/img/work/jkr-sk-kuala-namadan/hd/r3.jpg'] },
   { slug: 'jkr-klinik-mansiat', name: 'JKR Klinik Mansiat', sector: 'government',
     client: 'Jabatan Kerja Raya', location: 'Sabah', year: null, value: null, scope: 'Public healthcare facility',
-    images: ['government/jkr-klinik-mansiat/WhatsApp%20Image%202026-05-11%20at%201.38.37%20PM%20%281%29-OC4BqNjNocOqtt8akfH4rObWPPe1Yf.jpg', 'government/jkr-klinik-mansiat/WhatsApp%20Image%202026-05-11%20at%201.38.37%20PM%20%282%29-eCFJzjpIW2WanV4p5sLvpm8tBsYGTY.jpg', 'government/jkr-klinik-mansiat/WhatsApp%20Image%202026-05-11%20at%201.38.37%20PM%20%283%29-4NmYhLElR8TXOGKoDZFJXk6v1MWiYI.jpg', 'government/jkr-klinik-mansiat/WhatsApp%20Image%202026-05-11%20at%201.38.37%20PM-6fq5sdib7HOL6Et5kmGqOLT8SV5vEB.jpg'] },
+    images: ['assets/img/work/jkr-klinik-mansiat/hd/r1.jpg', 'assets/img/work/jkr-klinik-mansiat/hd/r2.jpg', 'assets/img/work/jkr-klinik-mansiat/hd/r3.jpg', 'assets/img/work/jkr-klinik-mansiat/hd/r4.jpg'] },
 
   // ---- Hotels & resorts
   { slug: 'kk-hyatt', name: 'KK Hyatt', sector: 'hotels',
     client: 'Hyatt Regency', location: 'Kota Kinabalu', year: null, value: null, scope: 'Hospitality fit-out',
-    images: ['hospitality/kk-hyatt/2.1-V9FQg4HPEJ5mqmUCwjE66HN8F2pwB0.jpg', 'hospitality/kk-hyatt/2%20new-N3UUKrFITcRlYQiCNyUH9NZRPAdF3z.jpg', 'hospitality/kk-hyatt/6-rdlGZQMmo7q8K02Ow11ZMXQxyuQHxh.jpg', 'hospitality/kk-hyatt/7-BGuP3SdYWGbFW4Sv5zL1HEDSNPcBO3.jpg'] },
+    images: ['assets/img/work/kk-hyatt/hd/r1.jpg', 'assets/img/work/kk-hyatt/hd/r2.jpg', 'assets/img/work/kk-hyatt/hd/r3.jpg', 'assets/img/work/kk-hyatt/hd/r4.jpg'] },
 
   // ---- Corporate offices
   { slug: 'vts-group-sutera', name: 'VTS Group Sutera', sector: 'corporate',
     client: 'VTS Group', location: 'Kota Kinabalu', year: '2023', value: 'RM3 million', scope: 'Corporate HQ & show gallery',
-    images: ['offices/vts-group-sutera/VTS%201.1-bEGj4eIdoW5E4yvXGNFcYDbvtn3Q2Y.jpg', 'offices/vts-group-sutera/VTS%201.2-seuF8lo89zEzO0JWIjWzPMOJW1aKG6.jpg', 'offices/vts-group-sutera/VTS%201.3-6GaACy27JLwacWr6obazFsgv8Hp9zI.jpg'] },
+    images: ['assets/img/work/vts-group-sutera/hd/r1.jpg', 'assets/img/work/vts-group-sutera/hd/r2.jpg', 'assets/img/work/vts-group-sutera/hd/r3.jpg'] },
   { slug: 'jsk-group-far-east', name: 'JSK Group Far East', sector: 'corporate',
     client: 'JSK Group', location: 'Kota Kinabalu', year: '2022', value: 'RM1 million', scope: 'Corporate office fit-out',
     images: ['assets/img/work/jsk/03.jpg', 'assets/img/work/jsk/02.jpg', 'assets/img/work/jsk/01.jpg', 'assets/img/work/jsk/04.jpg', 'assets/img/work/jsk/05.jpg', 'assets/img/work/jsk/06.jpg', 'assets/img/work/jsk/07.jpg', 'assets/img/work/jsk/08.jpg'] },
@@ -75,26 +75,26 @@ const PROJECTS = [
     images: ['assets/img/work/urban-space/01.jpg', 'assets/img/work/urban-space/02.jpg', 'assets/img/work/urban-space/03.jpg', 'assets/img/work/urban-space/04.jpg', 'assets/img/work/urban-space/05.jpg', 'assets/img/work/urban-space/09.jpg', 'assets/img/work/urban-space/06.jpg', 'assets/img/work/urban-space/07.jpg', 'assets/img/work/urban-space/08.jpg'] },
   { slug: 'forest-solution-riverson', name: 'Forest Solution Riverson', sector: 'corporate',
     client: 'Forest Solutions', location: 'Kota Kinabalu', year: null, value: null, scope: 'Corporate office fit-out',
-    images: ['offices/forest-solution-riverson/1-jr9KSycMSuhvQt6TFJoftiBE0UWbIj.jpg', 'offices/forest-solution-riverson/10-JnbqgjYUSn7OulB6Ukdw2rYMD6tLk3.jpg', 'offices/forest-solution-riverson/2-vj7LrtrlUlo941tZctf0VAeB99k6cd.jpg'] },
+    images: ['assets/img/work/forest-solution-riverson/hd/r1.jpg', 'assets/img/work/forest-solution-riverson/hd/r2.jpg', 'assets/img/work/forest-solution-riverson/hd/r3.jpg'] },
   { slug: 'jwa-group-plaza-yly', name: 'JWA Headquarters', sector: 'corporate',
     client: 'JWA Group', location: 'Inanam, Kota Kinabalu', year: null, value: null, scope: 'Headquarters fit-out',
-    images: ['offices/jwa-group-plaza-yly/IMG_1632-VpOGBlAzdvgul5wuNFXgVFSv10EcOu.jpg', 'offices/jwa-group-plaza-yly/IMG_1320-etxorBODe52Npn9IvPIaQWIGRQ7Khr.jpg', 'offices/jwa-group-plaza-yly/IMG_1617-5jPtdQ32mnAH7kZ0WzGyM4MgK3WLZz.jpg', 'offices/jwa-group-plaza-yly/IMG_E2423-2Q843AJWb7rFAuRghuTMuSaear9oAM.jpg'] },
+    images: ['assets/img/work/jwa-group-plaza-yly/hd/r1.jpg', 'assets/img/work/jwa-group-plaza-yly/hd/r2.jpg', 'assets/img/work/jwa-group-plaza-yly/hd/r3.jpg', 'assets/img/work/jwa-group-plaza-yly/hd/r4.jpg'] },
 
   // ---- Commercial & showrooms
   { slug: 'putatan-toyota', name: 'Putatan Toyota', sector: 'commercial', label: 'Showroom',
     client: 'Toyota', location: 'Putatan', year: null, value: null, scope: '3S centre design & build',
-    images: ['assets/img/work/putatan-toyota/hd/01.jpg', 'assets/img/work/putatan-toyota/hd/02.jpg', 'commercial/putatan-toyota/01-lR1NwTSNO8zCrXwWDBWczQxdGjqPkV.jpg', 'commercial/putatan-toyota/02-kcXTEcexBtGXflf7QpyoaXrAvH9srp.jpg', 'commercial/putatan-toyota/03-0jepEsO4TLMqnCvFPBe15jYOfIXsEK.jpg', 'commercial/putatan-toyota/04-fZLcbMstUqyqnOYKhN4BCJQVZbFMNY.jpg'] },
+    images: ['assets/img/work/putatan-toyota/hd/01.jpg', 'assets/img/work/putatan-toyota/hd/02.jpg', 'assets/img/work/putatan-toyota/hd/r1.jpg', 'assets/img/work/putatan-toyota/hd/r2.jpg', 'assets/img/work/putatan-toyota/hd/r3.jpg', 'assets/img/work/putatan-toyota/hd/r4.jpg'] },
   { slug: 'ranau-one-superstore', name: 'Ranau One Superstore', sector: 'commercial',
     client: null, location: 'Ranau', year: null, value: null, scope: 'Retail fit-out',
-    images: ['commercial/ranau-one-superstore/IMG_0243-m1HVszaiV3j7CKc5Al8T43Hfhy9Trd.jpg', 'commercial/ranau-one-superstore/IMG_0248-6FqJUvWg9MMb9oXcpPv3FceusHe8nv.jpg', 'commercial/ranau-one-superstore/IMG_0251-FnalCvzJCoOtn4LKOK61lgxq6ZvSkP.jpg'] },
+    images: ['assets/img/work/ranau-one-superstore/hd/r1.jpg', 'assets/img/work/ranau-one-superstore/hd/r2.jpg', 'assets/img/work/ranau-one-superstore/hd/r3.jpg'] },
   { slug: 'k-avenue-lido', name: 'K Avenue Lido', sector: 'commercial',
     client: null, location: 'Kota Kinabalu', year: null, value: null, scope: 'Commercial development',
-    images: ['commercial/k-avenue-lido/C1-W13aaxxap45V0t9eEifAPgcK7x2aGu.jpg', 'commercial/k-avenue-lido/C2-MQxqfqshBRpQ1etA0l06GlLxKjU5cn.jpg', 'commercial/k-avenue-lido/C3-2eFrZ0lz4yxtLH1gtyQ1ZHkt6yRblI.jpg'] },
+    images: ['assets/img/work/k-avenue-lido/hd/r1.jpg', 'assets/img/work/k-avenue-lido/hd/r2.jpg', 'assets/img/work/k-avenue-lido/hd/r3.jpg'] },
 
   // ---- Restaurants, bars & cafes (company profile, Sept 2026)
   { slug: 'dragon-palace-suria', name: 'Dragon Palace', sector: 'fnb', label: 'Restaurant',
     client: 'Dragon Palace', location: 'Kota Kinabalu', year: '2018', value: 'RM2 million', scope: 'Restaurant design & fit-out',
-    images: ['fnb/dragon-palace-suria/IMG_1551-QCEvRjyUjKUVqrEYZS2sIolLNMJQ60.jpg', 'fnb/dragon-palace-suria/IMG_1560-9hRbqy8jIWeEddIFva1Z8IMaMWLXUy.jpg', 'fnb/dragon-palace-suria/IMG_1569-GdM7lOSciyxcz6owhgtG4Xmzp8vQTZ.jpg', 'fnb/dragon-palace-suria/IMG_1582-WfA1ggcyNTzjKjZxAk0e9waMtsD9oS.jpg'] },
+    images: ['assets/img/work/dragon-palace-suria/hd/r1.jpg', 'assets/img/work/dragon-palace-suria/hd/r2.jpg', 'assets/img/work/dragon-palace-suria/hd/r3.jpg', 'assets/img/work/dragon-palace-suria/hd/r4.jpg'] },
   { slug: 'brown-fox-cafe', name: 'Brown Fox Cafe', sector: 'fnb', label: 'Bars & Cafes',
     client: 'Brown Fox Cafe', location: 'Kota Kinabalu', year: '2020', value: 'Under RM1 million', scope: 'Cafe design & fit-out',
     images: ['assets/img/projects/brown-fox-cafe-1.jpg', 'assets/img/projects/brown-fox-cafe-2.jpg', 'assets/img/projects/brown-fox-cafe-3.jpg'] },
@@ -105,19 +105,19 @@ const PROJECTS = [
   // ---- Residential (kept at the back; list follows the company profile)
   { slug: 'jtt-condo', name: 'JTT Condominium', sector: 'residential',
     client: 'Private client', location: 'Kota Kinabalu', year: '2025', value: 'RM1 million', scope: 'Residential interior',
-    images: ['assets/img/work/jtt-condo/01.jpg', 'residential/jtt-condo/6089413858314797363-uL2PeKCpSXkixCeerCsSJTCZc36dPr.jpg', 'residential/jtt-condo/6089413858314797368-UnAvp9Iw78UiswXmIqkik78NOgS2vy.jpg'] },
+    images: ['assets/img/work/jtt-condo/01.jpg', 'assets/img/work/jtt-condo/hd/r1.jpg', 'assets/img/work/jtt-condo/hd/r2.jpg'] },
   { slug: 'taman-emas', name: 'Taman Emas Residence', sector: 'residential',
     client: 'Private client', location: 'Kota Kinabalu', year: '2023', value: 'RM3 million', scope: 'Residential design & build',
-    images: ['assets/img/work/taman-emas/hd/01.jpg', 'residential/taman-emas-bungalow/Taman%20Emas%20Exeterior%20%282%29-5ZR3WLAY5ubI6YGzGdmUG66MsodEXQ.jpg', 'residential/taman-emas-bungalow/Taman%20Emas%20Exeterior%20%284%29-33r8LzsX17XYOeAcsOeksAhREyLJ86.jpg'] },
+    images: ['assets/img/work/taman-emas/hd/01.jpg', 'assets/img/work/taman-emas/hd/r1.jpg', 'assets/img/work/taman-emas/hd/r2.jpg'] },
   { slug: 'prima-jaya', name: 'Prima Jaya Residence', sector: 'residential',
     client: 'Private client', location: 'Kota Kinabalu', year: '2022', value: 'RM2 million', scope: 'Residential design & build',
-    images: ['assets/img/work/prima-jaya/01.jpg', 'residential/taman-prima-jaya/IMG_20210204_134031-5QrR2xWyXohWBIPxjfQtsgBmxy6j8v.jpg', 'residential/taman-prima-jaya/IMG_20210204_134321-kkOqBVnxlihY2Fy4h2CCj5eMI5P0Ln.jpg'] },
+    images: ['assets/img/work/prima-jaya/01.jpg', 'assets/img/work/prima-jaya/hd/r1.jpg', 'assets/img/work/prima-jaya/hd/r2.jpg'] },
   { slug: 'alamesra', name: 'Alamesra Residence', sector: 'residential',
     client: 'Private client', location: 'Kota Kinabalu', year: '2019', value: 'RM2 million', scope: 'Residential design & build',
     images: ['assets/img/projects/alamesra-1.jpg', 'assets/img/projects/alamesra-2.jpg', 'assets/img/projects/alamesra-3.jpg'] },
   { slug: 'element-utara', name: 'Elemen Utara KK', sector: 'residential', label: 'Residential Interior',
     client: 'Elemen Utara KK', location: 'Kota Kinabalu', year: '2018', value: 'Under RM1 million', scope: 'Residential interior',
-    images: ['commercial/element-utara/IMG_4709-OXCC48BvJYK68oNLW9D1rEiqgjNFbb.jpg', 'commercial/element-utara/IMG_4714-vdo55vYte8H8ibQFHCERfTecIhDPSU.jpg', 'commercial/element-utara/IMG_4727-CnyYxAykf1vrN3pUdW22iziYh5wZZh.jpg'] }
+    images: ['assets/img/work/element-utara/hd/r1.jpg', 'assets/img/work/element-utara/hd/r2.jpg', 'assets/img/work/element-utara/hd/r3.jpg'] }
 ];
 
 PROJECTS.forEach(p => {
