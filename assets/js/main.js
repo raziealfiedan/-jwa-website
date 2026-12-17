@@ -596,7 +596,7 @@ function initProjects() {
   let shown = STEP;
   const card = p => `
       <a class="alb" href="${projectUrl(p)}">
-        <img src="${p.images[0]}" alt="${p.name}" loading="lazy">
+        <img src="${p.thumbs[0]}" alt="${p.name}" loading="lazy" decoding="async">
         ${p.ongoing ? '<span class="alb-tag">Under construction</span>' : ''}
         
         <span class="alb-cap"><small>${p.sectorLabel}</small><b>${p.name}</b><span>${[p.location, p.year].filter(Boolean).join(' · ')}</span></span>
@@ -654,17 +654,17 @@ function initProjectPage() {
   const backBtn = document.querySelector('[data-p-back]');
   if (backBtn) backBtn.addEventListener('click', e => { if (/projects\.html/.test(document.referrer) && history.length > 1) { e.preventDefault(); history.back(); } });
   const gal = root.querySelector('[data-p-gallery]');
-  gal.innerHTML = p.images.map((src, j) => `<button type="button" class="pg-item${j === 0 ? ' pg-item--wide' : ''}" data-i="${j}" aria-label="Open photo ${j + 1}"><img src="${src}" alt="${p.name}, photo ${j + 1}" loading="lazy"></button>`).join('');
+  gal.innerHTML = p.images.map((src, j) => `<button type="button" class="pg-item${j === 0 ? ' pg-item--wide' : ''}" data-i="${j}" aria-label="Open photo ${j + 1}"><img src="${j === 0 ? src : p.thumbs[j]}" alt="${p.name}, photo ${j + 1}" loading="lazy" decoding="async"></button>`).join('');
   // Related: same sector first
   const rel = PROJECTS.filter(q => q !== p && q.sector === p.sector).concat(PROJECTS.filter(q => q !== p && q.sector !== p.sector)).slice(0, 3);
   const relEl = root.querySelector('[data-p-related]'); if (relEl) relEl.innerHTML = rel.map(q => `
-    <a class="pcard" href="${projectUrl(q)}"><span class="pcard-media"><img src="${q.images[0]}" alt="${q.name}" loading="lazy"></span>
+    <a class="pcard" href="${projectUrl(q)}"><span class="pcard-media"><img src="${q.thumbs[0]}" alt="${q.name}" loading="lazy" decoding="async"></span>
       <span class="pcard-body"><span class="pcard-sector">${q.sectorLabel}</span><b>${q.name}</b><span class="pcard-meta">${[q.location, q.year].filter(Boolean).join('<i aria-hidden="true">·</i>')}</span></span></a>`).join('');
   // Lightbox
   const lb = document.querySelector('.lightbox');
   const img = lb.querySelector('.lb-stage img'), cnt = lb.querySelector('.lb-count');
   let idx = 0, last = null;
-  const show = () => { img.src = p.images[idx]; img.alt = `${p.name}, photo ${idx + 1}`; cnt.textContent = `${String(idx + 1).padStart(2, '0')} / ${String(p.images.length).padStart(2, '0')}`; };
+  const show = () => { img.src = p.images[idx]; [1, -1].forEach(d => { const n = new Image(); n.src = p.images[(idx + d + p.images.length) % p.images.length]; }); img.alt = `${p.name}, photo ${idx + 1}`; cnt.textContent = `${String(idx + 1).padStart(2, '0')} / ${String(p.images.length).padStart(2, '0')}`; };
   const close = () => { lb.hidden = true; document.body.style.overflow = ''; last?.focus(); };
   gal.addEventListener('click', e => { const b = e.target.closest('[data-i]'); if (!b) return; idx = +b.dataset.i; last = b; show(); lb.hidden = false; document.body.style.overflow = 'hidden'; lb.querySelector('.lb-close').focus(); });
   lb.querySelector('.lb-close').addEventListener('click', close);

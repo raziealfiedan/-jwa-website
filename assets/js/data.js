@@ -134,3 +134,7 @@ PROJECTS.forEach(p => {
   const rest = PROJECTS.filter(p => !first.includes(p.slug)).sort((a, b) => (sec(a.sector) - sec(b.sector)) || ((+b.year || 0) - (+a.year || 0)));
   PROJECTS.splice(0, PROJECTS.length, ...head, ...rest);
 })();
+
+/* v93 · small thumbnails for cards and gallery grids; full photos open in the lightbox */
+const thumbOf = s => s.startsWith('assets/img/') ? 'assets/thumbs/' + s.slice(11).replace(/\//g, '-').replace(/\.(jpe?g|png)$/i, '.webp') : s;
+PROJECTS.forEach(p => { p.thumbs = p.images.map(thumbOf); });
