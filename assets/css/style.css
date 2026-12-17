@@ -2563,3 +2563,6 @@ img[alt^="Elemen Utara KK"]{transform:scale(1.17);transform-origin:0 0}
 
 /* v94 · lightbox shows the preview at once, sharp photo swaps in when loaded */
 .lb-stage img.lb-soft{filter:blur(.4px);opacity:1!important}
+
+/* v95 · six facts when the contract value is not shown */
+@media (min-width: 1001px) { .pfacts--hero.pfacts--n6 { grid-template-columns: repeat(6, 1fr); } }

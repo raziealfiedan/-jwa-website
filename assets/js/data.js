@@ -138,3 +138,38 @@ PROJECTS.forEach(p => {
 /* v93 · small thumbnails for cards and gallery grids; full photos open in the lightbox */
 const thumbOf = s => s.startsWith('assets/img/') ? 'assets/thumbs/' + s.slice(11).replace(/\//g, '-').replace(/\.(jpe?g|png)$/i, '.webp') : s;
 PROJECTS.forEach(p => { p.thumbs = p.images.map(thumbOf); });
+
+/* v95 · project information from JWA (PROJECT INFO 17.12.2026) */
+(function () {
+  const I = {
+    'sesb-kwsp-hq':          { type: 'Corporate offices', scope: 'Interior Design & Build', value: 'RM41.8 million' },
+    'qhazanah-sabah-ppns':   { type: 'Corporate offices', scope: 'Interior Design & Build', value: 'RM6.2 million' },
+    'suria-capital-jq':      { type: 'Corporate offices', scope: 'Interior Design & Build', value: 'RM3.9 million' },
+    'vts-group-sutera':      { type: 'Corporate offices', scope: 'Interior Design & Build', value: 'RM3.4 million' },
+    'urban-space-co-working':{ type: 'Corporate offices', scope: 'Interior Design & Build', value: 'RM916k' },
+    'jsk-group-far-east':    { type: 'Corporate offices', scope: 'Interior Design & Build', value: 'RM1.1 million' },
+    'conocophillips-office': { type: 'Corporate offices', scope: 'Interior Fit-Out & Renovation' },
+    'inanam-taipan-ibis':    { client: 'ibis Styles', type: 'Hotel', scope: 'Design & Build', value: 'RM3.17 million' },
+    'putatan-proton':        { type: 'Showroom', scope: 'Design & Build', value: 'RM4.6 million' },
+    'sesb-keningau':         { type: 'Corporate offices', scope: 'Design & Build', year: '2025', value: 'RM1.8 million' },
+    'jwa-group-plaza-yly':   { type: 'Corporate offices', scope: 'Design & Build', year: '2022', hideValue: true },
+    'forest-solution-riverson': { type: 'Corporate offices', scope: 'Interior Design & Build', year: '2020', value: 'RM686k' },
+    'jkr-sk-kuala-namadan':  { type: 'Government', scope: 'Architectural consultancy', year: 'On-going', status: 'On-going', hideValue: true },
+    'jkr-klinik-mansiat':    { type: 'Government', scope: 'Architectural consultancy', year: 'On-going', status: 'On-going', hideValue: true },
+    'kundasang-golf-villa':  { client: 'JC Alliance Property Sdn Bhd', type: 'Resorts', scope: 'Architecture & Interior Design Services', value: 'RM120k' },
+    'kk-hyatt':              { type: 'Hotel', scope: 'Interior Design Consultancy', year: '2023', value: 'RM50k' },
+    'putatan-toyota':        { client: 'Harapan Menang Sdn Bhd', type: 'Showroom', scope: 'Architectural Design & Technical Advisory', year: '2020', value: 'RM80k' },
+    'ranau-one-superstore':  { client: 'One Superstore Sdn Bhd', type: 'Commercial', scope: 'Design & Build', year: '2021', value: 'RM2.09 million' },
+    'k-avenue-lido':         { client: 'Mega City Avenue Sdn Bhd', type: 'Show Unit', scope: 'Interior Design & Build', year: '2018', value: 'RM309k' },
+    'inanam-sesb-warehouse': { type: 'Warehouse', scope: 'Design & Build', value: 'RM31.88 million' },
+    'brown-fox-cafe':        { type: 'Bars & Cafes', scope: 'Design & Build', value: 'RM143k' },
+    'dragon-palace-suria':   { type: 'Restaurant', scope: 'Interior Design & Build', value: 'RM2.2 million' },
+    'kudat-golf-marina':     { type: 'Bars & Cafes', scope: 'Design & Build', value: 'RM500k' },
+    'jtt-condo':             { type: 'Residential', scope: 'Interior Design & Build', value: 'RM690k' },
+    'taman-emas':            { type: 'Residential', scope: 'Design & Build', value: 'RM2.62 million' },
+    'prima-jaya':            { type: 'Residential', scope: 'Design & Build', value: 'RM1.63 million' },
+    'alamesra':              { type: 'Residential', scope: 'Design & Build', value: 'RM2.35 million' },
+    'element-utara':         { type: 'Residential', scope: 'Interior Design & Build', value: 'RM388k' }
+  };
+  PROJECTS.forEach(p => { if (I[p.slug]) Object.assign(p, I[p.slug]); });
+})();

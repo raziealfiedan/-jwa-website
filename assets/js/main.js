@@ -643,12 +643,13 @@ function initProjectPage() {
   hero.querySelector('[data-p-sector]').textContent = p.sectorLabel;
   hero.querySelector('[data-p-lead]').textContent = p.story || `${p.scope}${p.client && p.client !== 'Private client' ? ` for ${p.client}` : ''}, ${p.location}.`;
   const TBC = '<span class="tbc">To be confirmed</span>';
+  document.querySelector('[data-p-facts]').classList.toggle('pfacts--n6', !!p.hideValue);
   document.querySelector('[data-p-facts]').innerHTML = `
     <div>${ICON.building}<dt>Client</dt><dd>${p.client || TBC}</dd></div>
     <div>${ICON.pin}<dt>Location</dt><dd>${p.location}</dd></div>
     <div>${ICON.years}<dt>Year</dt><dd>${p.year || TBC}</dd></div>
-    <div>${ICON.value}<dt>Contract value</dt><dd>${p.value || TBC}</dd></div>
-    <div>${ICON.crane}<dt>Status</dt><dd>${p.ongoing ? 'Under construction' : 'Completed'}</dd></div>
+    ${p.hideValue ? '' : `<div>${ICON.value}<dt>Contract value</dt><dd>${p.value || TBC}</dd></div>`}
+    <div>${ICON.crane}<dt>Status</dt><dd>${p.status || (p.ongoing ? 'Under construction' : 'Completed')}</dd></div>
     <div>${ICON.building}<dt>Project type</dt><dd>${p.type || p.sectorLabel}</dd></div>
     <div>${ICON.plan}<dt>Scope</dt><dd>${p.scope}</dd></div>`;
   const backBtn = document.querySelector('[data-p-back]');
