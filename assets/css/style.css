@@ -2560,3 +2560,6 @@ img[alt^="Elemen Utara KK"]{transform:scale(1.17);transform-origin:0 0}
 .pfacts.pfacts--hero div + div { border-left: 1px solid rgba(255,255,255,.22); padding-left: 14px; }
 @media (max-width: 1000px) { .pfacts.pfacts--hero div:nth-child(3n+1) { border-left: 0; padding-left: 0; } }
 @media (max-width: 600px) { .pfacts.pfacts--hero div:nth-child(3n+1) { border-left: 1px solid rgba(255,255,255,.22); padding-left: 14px; } .pfacts.pfacts--hero div:nth-child(odd) { border-left: 0; padding-left: 0; } }
+
+/* v94 · lightbox shows the preview at once, sharp photo swaps in when loaded */
+.lb-stage img.lb-soft{filter:blur(.4px);opacity:1!important}

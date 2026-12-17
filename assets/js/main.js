@@ -664,7 +664,7 @@ function initProjectPage() {
   const lb = document.querySelector('.lightbox');
   const img = lb.querySelector('.lb-stage img'), cnt = lb.querySelector('.lb-count');
   let idx = 0, last = null;
-  const show = () => { img.src = p.images[idx]; [1, -1].forEach(d => { const n = new Image(); n.src = p.images[(idx + d + p.images.length) % p.images.length]; }); img.alt = `${p.name}, photo ${idx + 1}`; cnt.textContent = `${String(idx + 1).padStart(2, '0')} / ${String(p.images.length).padStart(2, '0')}`; };
+  const show = () => { const k = idx, full = p.images[k]; img.src = p.thumbs[k]; img.classList.add('lb-soft'); const f = new Image(); f.onload = () => { if (idx === k) { img.src = full; img.classList.remove('lb-soft'); } }; f.src = full; [1, -1].forEach(d => { const n = new Image(); n.src = p.images[(k + d + p.images.length) % p.images.length]; }); img.alt = `${p.name}, photo ${k + 1}`; cnt.textContent = `${String(k + 1).padStart(2, '0')} / ${String(p.images.length).padStart(2, '0')}`; };
   const close = () => { lb.hidden = true; document.body.style.overflow = ''; last?.focus(); };
   gal.addEventListener('click', e => { const b = e.target.closest('[data-i]'); if (!b) return; idx = +b.dataset.i; last = b; show(); lb.hidden = false; document.body.style.overflow = 'hidden'; lb.querySelector('.lb-close').focus(); });
   lb.querySelector('.lb-close').addEventListener('click', close);
