@@ -136,6 +136,62 @@ PROJECTS.forEach(p => {
 })();
 
 /* v93 · small thumbnails for cards and gallery grids; full photos open in the lightbox */
+/* v97 · extra photos from JWA (Newly added for Website) */
+(function () { const X = {
+ "ranau-one-superstore": [
+  "assets/img/work/ranau-one-superstore/hd/n1.jpg",
+  "assets/img/work/ranau-one-superstore/hd/n2.jpg",
+  "assets/img/work/ranau-one-superstore/hd/n3.jpg",
+  "assets/img/work/ranau-one-superstore/hd/n4.jpg",
+  "assets/img/work/ranau-one-superstore/hd/n5.jpg",
+  "assets/img/work/ranau-one-superstore/hd/n6.jpg",
+  "assets/img/work/ranau-one-superstore/hd/n7.jpg",
+  "assets/img/work/ranau-one-superstore/hd/n8.jpg",
+  "assets/img/work/ranau-one-superstore/hd/n9.jpg",
+  "assets/img/work/ranau-one-superstore/hd/n10.jpg",
+  "assets/img/work/ranau-one-superstore/hd/n11.jpg"
+ ],
+ "kk-hyatt": [
+  "assets/img/work/kk-hyatt/hd/n1.jpg",
+  "assets/img/work/kk-hyatt/hd/n2.jpg",
+  "assets/img/work/kk-hyatt/hd/n3.jpg",
+  "assets/img/work/kk-hyatt/hd/n4.jpg"
+ ],
+ "k-avenue-lido": [
+  "assets/img/work/k-avenue-lido/hd/n1.jpg",
+  "assets/img/work/k-avenue-lido/hd/n2.jpg",
+  "assets/img/work/k-avenue-lido/hd/n3.jpg",
+  "assets/img/work/k-avenue-lido/hd/n4.jpg",
+  "assets/img/work/k-avenue-lido/hd/n5.jpg",
+  "assets/img/work/k-avenue-lido/hd/n6.jpg",
+  "assets/img/work/k-avenue-lido/hd/n7.jpg",
+  "assets/img/work/k-avenue-lido/hd/n8.jpg",
+  "assets/img/work/k-avenue-lido/hd/n9.jpg",
+  "assets/img/work/k-avenue-lido/hd/n10.jpg",
+  "assets/img/work/k-avenue-lido/hd/n11.jpg",
+  "assets/img/work/k-avenue-lido/hd/n12.jpg"
+ ],
+ "forest-solution-riverson": [
+  "assets/img/work/forest-solution-riverson/hd/n1.jpg",
+  "assets/img/work/forest-solution-riverson/hd/n2.jpg",
+  "assets/img/work/forest-solution-riverson/hd/n3.jpg",
+  "assets/img/work/forest-solution-riverson/hd/n4.jpg",
+  "assets/img/work/forest-solution-riverson/hd/n5.jpg",
+  "assets/img/work/forest-solution-riverson/hd/n6.jpg",
+  "assets/img/work/forest-solution-riverson/hd/n7.jpg",
+  "assets/img/work/forest-solution-riverson/hd/n8.jpg",
+  "assets/img/work/forest-solution-riverson/hd/n9.jpg",
+  "assets/img/work/forest-solution-riverson/hd/n10.jpg",
+  "assets/img/work/forest-solution-riverson/hd/n11.jpg"
+ ],
+ "inanam-taipan-ibis": [
+  "assets/img/work/inanam-taipan-ibis/hd/22.jpg",
+  "assets/img/work/inanam-taipan-ibis/hd/23.jpg",
+  "assets/img/work/inanam-taipan-ibis/hd/24.jpg",
+  "assets/img/work/inanam-taipan-ibis/hd/25.jpg"
+ ]
+};
+  PROJECTS.forEach(p => { if (X[p.slug]) p.images = p.images.concat(X[p.slug]); }); })();
 const thumbOf = s => s.startsWith('assets/img/') ? 'assets/thumbs/' + s.slice(11).replace(/\//g, '-').replace(/\.(jpe?g|png)$/i, '.webp') : s;
 PROJECTS.forEach(p => { p.thumbs = p.images.map(thumbOf); });
 
