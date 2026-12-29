@@ -27,7 +27,7 @@ const PROJECTS = [
     images: ['assets/img/work/sesb-hq/07.jpg', 'assets/img/work/sesb-hq/11.jpg', 'assets/img/work/sesb-hq/06.jpg', 'assets/img/work/sesb-hq/17.jpg', 'assets/img/work/sesb-hq/02.jpg', 'assets/img/work/sesb-hq/22.jpg', 'assets/img/work/sesb-hq/12.jpg', 'assets/img/work/sesb-hq/10.jpg', 'assets/img/work/sesb-hq/15.jpg', 'assets/img/work/sesb-hq/24.jpg', 'assets/img/work/sesb-hq/01.jpg', 'assets/img/work/sesb-hq/09.jpg', 'assets/img/work/sesb-hq/14.jpg', 'assets/img/work/sesb-hq/26.jpg', 'assets/img/work/sesb-hq/25.jpg', 'assets/img/work/sesb-hq/28.jpg', 'assets/img/work/sesb-phase2/03.jpg', 'assets/img/work/sesb-phase2/01.jpg', 'assets/img/work/sesb-phase2/02.jpg', 'assets/img/work/sesb-phase2/05.jpg', 'assets/img/work/sesb-phase2/06.jpg', 'assets/img/work/sesb-phase1/03.jpg', 'assets/img/work/sesb-phase1/06.jpg', 'assets/img/work/sesb-phase1/01.jpg'] },
   { slug: 'inanam-taipan-ibis', story: 'A hotel that lights up Inanam at dusk, designed and built from the ground up by JWA.', name: 'ibis Styles Kota Kinabalu Inanam', sector: 'hotels',
     client: null, location: 'Inanam, Kota Kinabalu', year: '2018', value: 'RM3 million', scope: 'Hotel design & build',
-    images: ['assets/img/work/inanam-taipan-ibis/hd/01.jpg', 'assets/img/work/inanam-taipan-ibis/hd/02.jpg', 'assets/img/work/inanam-taipan-ibis/hd/03.jpg', 'assets/img/work/inanam-taipan-ibis/hd/04.jpg', 'assets/img/work/inanam-taipan-ibis/hd/05.jpg', 'assets/img/work/inanam-taipan-ibis/hd/06.jpg', 'assets/img/work/inanam-taipan-ibis/hd/07.jpg', 'assets/img/work/inanam-taipan-ibis/hd/08.jpg', 'assets/img/work/inanam-taipan-ibis/hd/09.jpg', 'assets/img/work/inanam-taipan-ibis/hd/10.jpg', 'assets/img/work/inanam-taipan-ibis/hd/11.jpg', 'assets/img/work/inanam-taipan-ibis/hd/12.jpg', 'assets/img/work/inanam-taipan-ibis/hd/13.jpg', 'assets/img/work/inanam-taipan-ibis/hd/14.jpg', 'assets/img/work/inanam-taipan-ibis/hd/15.jpg', 'assets/img/work/inanam-taipan-ibis/hd/16.jpg', 'assets/img/work/inanam-taipan-ibis/hd/17.jpg', 'assets/img/work/inanam-taipan-ibis/hd/18.jpg', 'assets/img/work/inanam-taipan-ibis/hd/19.jpg', 'assets/img/work/inanam-taipan-ibis/hd/20.jpg', 'assets/img/work/inanam-taipan-ibis/hd/21.jpg'] },
+    images: ['assets/img/work/inanam-taipan-ibis/hd/e01.jpg', 'assets/img/work/inanam-taipan-ibis/hd/e02.jpg', 'assets/img/work/inanam-taipan-ibis/hd/03.jpg', 'assets/img/work/inanam-taipan-ibis/hd/e04.jpg', 'assets/img/work/inanam-taipan-ibis/hd/e05.jpg', 'assets/img/work/inanam-taipan-ibis/hd/06.jpg', 'assets/img/work/inanam-taipan-ibis/hd/07.jpg', 'assets/img/work/inanam-taipan-ibis/hd/08.jpg', 'assets/img/work/inanam-taipan-ibis/hd/09.jpg', 'assets/img/work/inanam-taipan-ibis/hd/10.jpg', 'assets/img/work/inanam-taipan-ibis/hd/e11.jpg', 'assets/img/work/inanam-taipan-ibis/hd/e12.jpg', 'assets/img/work/inanam-taipan-ibis/hd/13.jpg', 'assets/img/work/inanam-taipan-ibis/hd/14.jpg', 'assets/img/work/inanam-taipan-ibis/hd/e15.jpg', 'assets/img/work/inanam-taipan-ibis/hd/16.jpg', 'assets/img/work/inanam-taipan-ibis/hd/17.jpg', 'assets/img/work/inanam-taipan-ibis/hd/18.jpg', 'assets/img/work/inanam-taipan-ibis/hd/19.jpg', 'assets/img/work/inanam-taipan-ibis/hd/20.jpg', 'assets/img/work/inanam-taipan-ibis/hd/21.jpg'] },
   { slug: 'inanam-sesb-warehouse', story: 'Under construction now: a warehouse and office for Sabah Electricity, designed and built by one team from the ground up.', name: 'Sabah Electricity Warehouse', sector: 'industrial', flagship: true, ongoing: true,
     client: 'Sabah Electricity Sdn Bhd', location: 'Inanam, Kota Kinabalu', year: '2025', value: 'RM32 million', scope: 'Warehouse & office design and build',
     images: ['assets/img/work/inanam-sesb-warehouse/hd/01.jpg', 'assets/img/work/inanam-sesb-warehouse/hd/02.jpg', 'assets/img/work/inanam-sesb-warehouse/hd/03.jpg', 'assets/img/work/inanam-sesb-warehouse/hd/04.jpg', 'assets/img/work/inanam-sesb-warehouse/hd/05.jpg', 'assets/img/work/inanam-sesb-warehouse/hd/06.jpg', 'assets/img/work/inanam-sesb-warehouse/hd/07.jpg', 'assets/img/work/inanam-sesb-warehouse/hd/08.jpg', 'assets/img/work/inanam-sesb-warehouse/hd/09.jpg', 'assets/img/work/inanam-sesb-warehouse/hd/10.jpg', 'assets/img/work/inanam-sesb-warehouse/hd/11.jpg', 'assets/img/work/inanam-sesb-warehouse/hd/12.jpg', 'assets/img/work/inanam-sesb-warehouse/hd/13.jpg', 'assets/img/work/inanam-sesb-warehouse/hd/14.jpg', 'assets/img/work/inanam-sesb-warehouse/hd/15.jpg', 'assets/img/work/inanam-sesb-warehouse/hd/16.jpg', 'assets/img/work/inanam-sesb-warehouse/hd/17.jpg', 'assets/img/work/inanam-sesb-warehouse/hd/18.jpg', 'assets/img/work/inanam-sesb-warehouse/hd/19.jpg', 'assets/img/work/inanam-sesb-warehouse/hd/20.jpg'] },
@@ -39,7 +39,7 @@ const PROJECTS = [
     images: ['assets/img/work/qhazanah/19.jpg', 'assets/img/work/qhazanah/08.jpg', 'assets/img/work/qhazanah/13.jpg', 'assets/img/work/qhazanah/11.jpg', 'assets/img/work/qhazanah/01.jpg', 'assets/img/work/qhazanah/05.jpg', 'assets/img/work/qhazanah/07.jpg', 'assets/img/work/qhazanah/03.jpg', 'assets/img/work/qhazanah/14.jpg', 'assets/img/work/qhazanah/21.jpg', 'assets/img/work/qhazanah/10.jpg', 'assets/img/work/qhazanah/04.jpg', 'assets/img/work/qhazanah/12.jpg', 'assets/img/work/qhazanah/26.jpg', 'assets/img/work/qhazanah/15.jpg', 'assets/img/work/qhazanah/09.jpg'] },
   { slug: 'kundasang-golf-villa', story: 'Villas in the cool highlands below Mount Kinabalu, shaped around the mountain view.', name: 'Kundasang Golf Villa', sector: 'hotels', label: 'Resort',
     client: null, location: 'Kundasang', year: '2016', value: null, scope: 'Resort villa design & build',
-    images: ['assets/img/work/kundasang-golf-villa/hd/01.jpg', 'assets/img/work/kundasang-golf-villa/hd/02.jpg', 'assets/img/work/kundasang-golf-villa/hd/04.jpg', 'assets/img/work/kundasang-golf-villa/hd/06.jpg', 'assets/img/work/kundasang-golf-villa/hd/07.jpg', 'assets/img/work/kundasang-golf-villa/hd/09.jpg', 'assets/img/work/kundasang-golf-villa/hd/10.jpg', 'assets/img/work/kundasang-golf-villa/hd/11.jpg', 'assets/img/work/kundasang-golf-villa/hd/12.jpg', 'assets/img/work/kundasang-golf-villa/hd/13.jpg', 'assets/img/work/kundasang-golf-villa/hd/14.jpg', 'assets/img/work/kundasang-golf-villa/hd/15.jpg', 'assets/img/work/kundasang-golf-villa/hd/16.jpg'] },
+    images: ['assets/img/work/kundasang-golf-villa/hd/01.jpg', 'assets/img/work/kundasang-golf-villa/hd/e02.jpg', 'assets/img/work/kundasang-golf-villa/hd/04.jpg', 'assets/img/work/kundasang-golf-villa/hd/06.jpg', 'assets/img/work/kundasang-golf-villa/hd/07.jpg', 'assets/img/work/kundasang-golf-villa/hd/09.jpg', 'assets/img/work/kundasang-golf-villa/hd/10.jpg', 'assets/img/work/kundasang-golf-villa/hd/11.jpg', 'assets/img/work/kundasang-golf-villa/hd/12.jpg', 'assets/img/work/kundasang-golf-villa/hd/13.jpg', 'assets/img/work/kundasang-golf-villa/hd/14.jpg', 'assets/img/work/kundasang-golf-villa/hd/15.jpg', 'assets/img/work/kundasang-golf-villa/hd/16.jpg'] },
   { slug: 'suria-capital-jq', story: 'A workplace for Suria Capital at JQ Central, where every detail was considered from first plan to final touch.', name: 'Suria Capital JQ Central', sector: 'corporate', flagship: true,
     client: 'Suria Capital Holdings Berhad', location: 'Kota Kinabalu', year: '2023', value: 'RM4 million', scope: 'Corporate office fit-out',
     images: ['assets/img/work/suria/01.jpg', 'assets/img/work/suria/02.jpg', 'assets/img/work/suria/12.jpg', 'assets/img/work/suria/05.jpg', 'assets/img/work/suria/06.jpg', 'assets/img/work/suria/11.jpg', 'assets/img/work/suria/16.jpg', 'assets/img/work/suria/13.jpg', 'assets/img/work/suria/08.jpg', 'assets/img/work/suria/04.jpg', 'assets/img/work/suria/09.jpg', 'assets/img/work/suria/03.jpg', 'assets/img/work/suria/14.jpg', 'assets/img/work/suria/17.jpg', 'assets/img/work/suria/10.jpg', 'assets/img/work/suria/07.jpg'] },
@@ -75,7 +75,7 @@ const PROJECTS = [
     images: ['assets/img/work/urban-space/01.jpg', 'assets/img/work/urban-space/02.jpg', 'assets/img/work/urban-space/03.jpg', 'assets/img/work/urban-space/04.jpg', 'assets/img/work/urban-space/05.jpg', 'assets/img/work/urban-space/09.jpg', 'assets/img/work/urban-space/06.jpg', 'assets/img/work/urban-space/07.jpg', 'assets/img/work/urban-space/08.jpg'] },
   { slug: 'forest-solution-riverson', name: 'Forest Solution Riverson', sector: 'corporate',
     client: 'Forest Solutions', location: 'Kota Kinabalu', year: null, value: null, scope: 'Corporate office fit-out',
-    images: ['assets/img/work/forest-solution-riverson/hd/r1.jpg', 'assets/img/work/forest-solution-riverson/hd/r2.jpg', 'assets/img/work/forest-solution-riverson/hd/r3.jpg'] },
+    images: ['assets/img/work/forest-solution-riverson/hd/e01.jpg', 'assets/img/work/forest-solution-riverson/hd/r2.jpg', 'assets/img/work/forest-solution-riverson/hd/r3.jpg'] },
   { slug: 'jwa-group-plaza-yly', name: 'JWA Headquarters', sector: 'corporate',
     client: 'JWA Group', location: 'Inanam, Kota Kinabalu', year: null, value: null, scope: 'Headquarters fit-out',
     images: ['assets/img/work/jwa-group-plaza-yly/hd/r1.jpg', 'assets/img/work/jwa-group-plaza-yly/hd/r2.jpg', 'assets/img/work/jwa-group-plaza-yly/hd/r3.jpg', 'assets/img/work/jwa-group-plaza-yly/hd/r4.jpg'] },
@@ -86,7 +86,7 @@ const PROJECTS = [
     images: ['assets/img/work/putatan-toyota/hd/01.jpg', 'assets/img/work/putatan-toyota/hd/02.jpg', 'assets/img/work/putatan-toyota/hd/r1.jpg', 'assets/img/work/putatan-toyota/hd/r2.jpg', 'assets/img/work/putatan-toyota/hd/r3.jpg', 'assets/img/work/putatan-toyota/hd/r4.jpg'] },
   { slug: 'ranau-one-superstore', name: 'Ranau One Superstore', sector: 'commercial',
     client: null, location: 'Ranau', year: null, value: null, scope: 'Retail fit-out',
-    images: ['assets/img/work/ranau-one-superstore/hd/r1.jpg', 'assets/img/work/ranau-one-superstore/hd/r2.jpg', 'assets/img/work/ranau-one-superstore/hd/r3.jpg'] },
+    images: ['assets/img/work/ranau-one-superstore/hd/e02.jpg', 'assets/img/work/ranau-one-superstore/hd/e06.jpg', 'assets/img/work/ranau-one-superstore/hd/e07.jpg'] },
   { slug: 'k-avenue-lido', name: 'K Avenue Lido', sector: 'commercial',
     client: null, location: 'Kota Kinabalu', year: null, value: null, scope: 'Commercial development',
     images: ['assets/img/work/k-avenue-lido/hd/r1.jpg', 'assets/img/work/k-avenue-lido/hd/r2.jpg', 'assets/img/work/k-avenue-lido/hd/r3.jpg'] },
@@ -108,7 +108,7 @@ const PROJECTS = [
     images: ['assets/img/work/jtt-condo/01.jpg', 'assets/img/work/jtt-condo/hd/r1.jpg', 'assets/img/work/jtt-condo/hd/r2.jpg'] },
   { slug: 'taman-emas', name: 'Taman Emas Residence', sector: 'residential',
     client: 'Private client', location: 'Kota Kinabalu', year: '2023', value: 'RM3 million', scope: 'Residential design & build',
-    images: ['assets/img/work/taman-emas/hd/01.jpg', 'assets/img/work/taman-emas/hd/r1.jpg', 'assets/img/work/taman-emas/hd/r2.jpg'] },
+    images: ['assets/img/work/taman-emas/hd/e01.jpg', 'assets/img/work/taman-emas/hd/r1.jpg', 'assets/img/work/taman-emas/hd/r2.jpg'] },
   { slug: 'prima-jaya', name: 'Prima Jaya Residence', sector: 'residential',
     client: 'Private client', location: 'Kota Kinabalu', year: '2022', value: 'RM2 million', scope: 'Residential design & build',
     images: ['assets/img/work/prima-jaya/01.jpg', 'assets/img/work/prima-jaya/hd/r1.jpg', 'assets/img/work/prima-jaya/hd/r2.jpg'] },
@@ -144,9 +144,9 @@ PROJECTS.forEach(p => {
   "assets/img/work/ranau-one-superstore/hd/n3.jpg",
   "assets/img/work/ranau-one-superstore/hd/n4.jpg",
   "assets/img/work/ranau-one-superstore/hd/n5.jpg",
-  "assets/img/work/ranau-one-superstore/hd/n6.jpg",
+  "assets/img/work/ranau-one-superstore/hd/e05.jpg",
   "assets/img/work/ranau-one-superstore/hd/n7.jpg",
-  "assets/img/work/ranau-one-superstore/hd/n8.jpg",
+  "assets/img/work/ranau-one-superstore/hd/e03.jpg",
   "assets/img/work/ranau-one-superstore/hd/n9.jpg",
   "assets/img/work/ranau-one-superstore/hd/n10.jpg",
   "assets/img/work/ranau-one-superstore/hd/n11.jpg"
@@ -192,6 +192,75 @@ PROJECTS.forEach(p => {
  ]
 };
   PROJECTS.forEach(p => { if (X[p.slug]) p.images = p.images.concat(X[p.slug]); }); })();
+/* v98: photos from JWA, 29/12/26 */
+;(() => { const add = {
+ "inanam-taipan-ibis": [
+  "assets/img/work/inanam-taipan-ibis/hd/e30.jpg",
+  "assets/img/work/inanam-taipan-ibis/hd/e31.jpg",
+  "assets/img/work/inanam-taipan-ibis/hd/e32.jpg",
+  "assets/img/work/inanam-taipan-ibis/hd/e33.jpg",
+  "assets/img/work/inanam-taipan-ibis/hd/e34.jpg",
+  "assets/img/work/inanam-taipan-ibis/hd/e35.jpg",
+  "assets/img/work/inanam-taipan-ibis/hd/e36.jpg",
+  "assets/img/work/inanam-taipan-ibis/hd/e37.jpg",
+  "assets/img/work/inanam-taipan-ibis/hd/e38.jpg"
+ ],
+ "ranau-one-superstore": [
+  "assets/img/work/ranau-one-superstore/hd/e04.jpg",
+  "assets/img/work/ranau-one-superstore/hd/e01.jpg"
+ ],
+ "qhazanah-sabah-ppns": [
+  "assets/img/work/qhazanah-sabah-ppns/hd/e01.jpg",
+  "assets/img/work/qhazanah-sabah-ppns/hd/e02.jpg",
+  "assets/img/work/qhazanah-sabah-ppns/hd/e03.jpg",
+  "assets/img/work/qhazanah-sabah-ppns/hd/e04.jpg",
+  "assets/img/work/qhazanah-sabah-ppns/hd/e05.jpg",
+  "assets/img/work/qhazanah-sabah-ppns/hd/e06.jpg",
+  "assets/img/work/qhazanah-sabah-ppns/hd/e07.jpg"
+ ],
+ "conocophillips-office": [
+  "assets/img/work/conocophillips-office/hd/w03.jpg",
+  "assets/img/work/conocophillips-office/hd/w08.jpg",
+  "assets/img/work/conocophillips-office/hd/w05.jpg",
+  "assets/img/work/conocophillips-office/hd/w09.jpg",
+  "assets/img/work/conocophillips-office/hd/w10.jpg",
+  "assets/img/work/conocophillips-office/hd/w01.jpg",
+  "assets/img/work/conocophillips-office/hd/w04.jpg",
+  "assets/img/work/conocophillips-office/hd/w07.jpg"
+ ],
+ "putatan-proton": [
+  "assets/img/work/putatan-proton/hd/p03.jpg",
+  "assets/img/work/putatan-proton/hd/p04.jpg",
+  "assets/img/work/putatan-proton/hd/p10.jpg",
+  "assets/img/work/putatan-proton/hd/p02.jpg",
+  "assets/img/work/putatan-proton/hd/p09.jpg",
+  "assets/img/work/putatan-proton/hd/p05.jpg",
+  "assets/img/work/putatan-proton/hd/p06.jpg",
+  "assets/img/work/putatan-proton/hd/p01.jpg",
+  "assets/img/work/putatan-proton/hd/p11.jpg",
+  "assets/img/work/putatan-proton/hd/p12.jpg"
+ ],
+ "element-utara": [
+  "assets/img/work/element-utara/hd/i4753.jpg",
+  "assets/img/work/element-utara/hd/i4740.jpg",
+  "assets/img/work/element-utara/hd/i4795.jpg",
+  "assets/img/work/element-utara/hd/i4782.jpg",
+  "assets/img/work/element-utara/hd/i4813.jpg",
+  "assets/img/work/element-utara/hd/i4827.jpg",
+  "assets/img/work/element-utara/hd/i4944.jpg",
+  "assets/img/work/element-utara/hd/i4766.jpg"
+ ],
+ "jsk-group-far-east": [
+  "assets/img/work/jsk-group-far-east/hd/f39.jpg",
+  "assets/img/work/jsk-group-far-east/hd/f98.jpg"
+ ]
+};
+  const front = {"taman-emas": [1, "assets/img/work/taman-emas/hd/e02.jpg"], "kundasang-golf-villa": [0, "assets/img/work/kundasang-golf-villa/hd/e02.jpg"], "sesb-keningau": [0, "assets/img/work/sesb-keningau/hd/e00.jpg"]};
+  PROJECTS.forEach(p => {
+    if (add[p.slug]) { const at = p.slug === 'qhazanah-sabah-ppns' ? 1 : p.images.length; p.images = [...p.images.slice(0, at), ...add[p.slug], ...p.images.slice(at)]; }
+    if (front[p.slug]) { const [i, src] = front[p.slug]; p.images = p.images.filter(x => x !== src); p.images.splice(i, 0, src); }
+  });
+})();
 const thumbOf = s => s.startsWith('assets/img/') ? 'assets/thumbs/' + s.slice(11).replace(/\//g, '-').replace(/\.(jpe?g|png)$/i, '.webp') : s;
 PROJECTS.forEach(p => { p.thumbs = p.images.map(thumbOf); });
 
