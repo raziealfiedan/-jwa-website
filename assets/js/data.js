@@ -261,6 +261,8 @@ PROJECTS.forEach(p => {
     if (front[p.slug]) { const [i, src] = front[p.slug]; p.images = p.images.filter(x => x !== src); p.images.splice(i, 0, src); }
   });
 })();
+/* v98: Brown Fox extension renders */
+;(() => { const p = PROJECTS.find(x => x.slug === 'brown-fox-cafe'); p.images = p.images.concat(['assets/img/work/brown-fox-cafe/hd/d1.jpg', 'assets/img/work/brown-fox-cafe/hd/d2.jpg', 'assets/img/work/brown-fox-cafe/hd/d3.jpg']); })();
 const thumbOf = s => s.startsWith('assets/img/') ? 'assets/thumbs/' + s.slice(11).replace(/\//g, '-').replace(/\.(jpe?g|png)$/i, '.webp') : s;
 PROJECTS.forEach(p => { p.thumbs = p.images.map(thumbOf); });
 
