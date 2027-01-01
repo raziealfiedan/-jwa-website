@@ -905,9 +905,9 @@ main > .sec--dark:last-child { margin-bottom: var(--inset); }
 .js .rv { opacity: 0; transform: translate3d(0, 26px, 0); }
 .rv.in { opacity: 1; transform: none; transition: opacity .9s var(--ease), transform 1.1s var(--ease); transition-delay: var(--d, 0ms); }
 /* Headlines rise word by word */
-.wr .w { display: inline-block; overflow: hidden; vertical-align: top; padding-bottom: .1em; margin-bottom: -.1em; }
+.wr .w { display: inline-block; overflow: hidden; vertical-align: top; padding-bottom: .2em; margin-bottom: -.2em; }
 .wr .w > span { display: inline-block; }
-.js .wr:not(.in) .w > span { transform: translate3d(0, 105%, 0); }
+.js .wr:not(.in) .w > span { transform: translate3d(0, 120%, 0); }
 .wr.in .w > span { transform: none; transition: transform 1s var(--ease); transition-delay: calc(var(--i) * 55ms + var(--d, 0ms)); }
 /* Photographs open like a curtain */
 .js .rvp:not(.in) { clip-path: inset(18% 0 0 0); }
@@ -2566,3 +2566,8 @@ img[alt^="Elemen Utara KK"]{transform:scale(1.17);transform-origin:0 0}
 
 /* v95 · six facts when the contract value is not shown */
 @media (min-width: 1001px) { .pfacts--hero.pfacts--n6 { grid-template-columns: repeat(6, 1fr); } }
+
+/* v100 · large gallery photo follows the grid rows, so tall photos no longer leave gaps beside them */
+@media (min-width: 701px) { .pg-item--wide img { position: absolute; inset: 0; } }
+/* v100 · intro line on the dark "One accountable team" block was dark grey on black */
+.sec--dark .vs-copy p.lead { color: #fff; }
